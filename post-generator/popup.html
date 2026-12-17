@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EngageWise</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>EngageWise</h1>
+      <p>AI LinkedIn Post Generator</p>
+    </header>
+
+    <section class="card">
+      <label for="apiKey">Gemini API Key</label>
+      <input id="apiKey" type="password" placeholder="Paste your Gemini API key" />
+
+      <button id="saveKey" class="btn secondary">Save API Key</button>
+
+      <p class="help">
+        Your API key is stored locally in Chrome.
+      </p>
+    </section>
+
+    <section class="card">
+      <label for="topic">Post topic</label>
+      <textarea id="topic" rows="5" placeholder="Example: My new AI tool that helps professionals write LinkedIn posts faster"></textarea>
+
+      <label for="tone">Tone</label>
+      <select id="tone">
+        <option value="professional">Professional</option>
+        <option value="simple">Simple</option>
+        <option value="confident">Confident</option>
+        <option value="inspirational">Inspirational</option>
+        <option value="storytelling">Storytelling</option>
+        <option value="thought leadership">Thought Leadership</option>
+      </select>
+
+      <label for="length">Length</label>
+      <select id="length">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+      </select>
+
+      <button id="generate" class="btn primary">Generate Posts</button>
+    </section>
+
+    <section id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Generating posts...</p>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>Generated options</h2>
+      <div id="postList"></div>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
