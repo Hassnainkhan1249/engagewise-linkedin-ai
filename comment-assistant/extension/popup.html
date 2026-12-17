@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EngageWise AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <section class="header">
+      <div class="logo">E</div>
+      <div>
+        <h1>EngageWise AI</h1>
+        <p>LinkedIn Comment Assistant</p>
+      </div>
+    </section>
+
+    <section class="notice">
+      AI suggests comments. You review, edit, copy, and post manually.
+    </section>
+
+    <button id="getPostBtn" class="primary-btn">
+      Get LinkedIn Post Text
+    </button>
+
+    <label for="postText">Post Text</label>
+    <textarea id="postText" placeholder="Open LinkedIn, select or hover near a post, then click the button above. You can also paste post text manually."></textarea>
+
+    <div class="control-grid">
+      <div>
+        <label for="toneSelect">Tone</label>
+        <select id="toneSelect">
+          <option value="professional">Professional</option>
+          <option value="supportive">Supportive</option>
+          <option value="thoughtful">Thoughtful</option>
+          <option value="question">Question-based</option>
+          <option value="bold">Bold opinion</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="lengthSelect">Length</label>
+        <select id="lengthSelect">
+          <option value="short">Short</option>
+          <option value="medium">Medium</option>
+          <option value="concise">Very concise</option>
+        </select>
+      </div>
+    </div>
+
+    <button id="generateBtn" class="primary-btn">
+      Generate AI Comments
+    </button>
+
+    <div id="statusBox" class="status hidden"></div>
+
+    <section class="suggestions-header">
+      <h2>Suggested Comments</h2>
+      <button id="clearBtn" class="secondary-btn">Clear</button>
+    </section>
+
+    <div id="commentsBox" class="comments-box">
+      <p class="empty-state">Generated comments will appear here.</p>
+    </div>
+
+    <footer>
+      <span>No automation. No auto-posting.</span>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

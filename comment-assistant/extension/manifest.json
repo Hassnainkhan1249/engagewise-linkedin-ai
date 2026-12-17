@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "EngageWise AI - LinkedIn Comment Assistant",
+  "version": "1.0.0",
+  "description": "Generate professional LinkedIn comment suggestions. Users manually review, copy, and post.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "http://localhost:8787/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "EngageWise AI"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
